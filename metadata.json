@@ -1,0 +1,6 @@
+{
+  "name": "Subtitle Timings Syncer",
+  "description": "An interactive studio to play, edit, fine-tune, and synchronize subtitles for video or music files, with real-time tapping and AI polish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
